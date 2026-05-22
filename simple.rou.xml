@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13.89"/>
+
+    <route id="r_ns"  edges="north_in  north_out"/>
+    <route id="r_sn"  edges="south_in south_out"/>
+    <route id="r_ew"  edges="east_in  east_out"/>
+    <route id="r_we"  edges="west_in west_out"/>
+    <vehicle id="ns_0"  type="car" route="r_ns" depart="0"/>
+    <vehicle id="sn_0"  type="car" route="r_sn" depart="2"/>
+    <vehicle id="ns_1"  type="car" route="r_ns" depart="4"/>
+    <vehicle id="sn_1"  type="car" route="r_sn" depart="6"/>
+    <vehicle id="ns_2"  type="car" route="r_ns" depart="8"/>
+    <vehicle id="sn_2"  type="car" route="r_sn" depart="10"/>
+    <vehicle id="ns_3"  type="car" route="r_ns" depart="12"/>
+    <vehicle id="sn_3"  type="car" route="r_sn" depart="14"/>
+    <vehicle id="ns_4"  type="car" route="r_ns" depart="16"/>
+    <vehicle id="sn_4"  type="car" route="r_sn" depart="18"/>
+    <vehicle id="ns_5"  type="car" route="r_ns" depart="20"/>
+    <vehicle id="sn_5"  type="car" route="r_sn" depart="22"/>
+    <vehicle id="ns_6"  type="car" route="r_ns" depart="24"/>
+    <vehicle id="sn_6"  type="car" route="r_sn" depart="26"/>
+    <vehicle id="ns_7"  type="car" route="r_ns" depart="28"/>
+    <vehicle id="sn_7"  type="car" route="r_sn" depart="30"/>
+    <vehicle id="ns_8"  type="car" route="r_ns" depart="32"/>
+    <vehicle id="sn_8"  type="car" route="r_sn" depart="34"/>
+    <vehicle id="ns_9"  type="car" route="r_ns" depart="36"/>
+    <vehicle id="sn_9"  type="car" route="r_sn" depart="38"/>
+    <vehicle id="ns_10"  type="car" route="r_ns" depart="40"/>
+    <vehicle id="sn_10"  type="car" route="r_sn" depart="42"/>
+    <vehicle id="ns_11"  type="car" route="r_ns" depart="44"/>
+    <vehicle id="sn_11"  type="car" route="r_sn" depart="46"/>
+    <vehicle id="ns_12"  type="car" route="r_ns" depart="48"/>
+    <vehicle id="sn_12"  type="car" route="r_sn" depart="50"/>
+    <vehicle id="ns_13"  type="car" route="r_ns" depart="52"/>
+    <vehicle id="sn_13"  type="car" route="r_sn" depart="54"/>
+    <vehicle id="ns_14"  type="car" route="r_ns" depart="56"/>
+    <vehicle id="sn_14"  type="car" route="r_sn" depart="58"/>
+    <vehicle id="ew_0"  type="car" route="r_ew" depart="0"/>
+    <vehicle id="we_0"  type="car" route="r_we" depart="3"/>
+    <vehicle id="ew_1"  type="car" route="r_ew" depart="6"/>
+    <vehicle id="we_1"  type="car" route="r_we" depart="9"/>
+    <vehicle id="ew_2"  type="car" route="r_ew" depart="12"/>
+    <vehicle id="we_2"  type="car" route="r_we" depart="15"/>
+    <vehicle id="ew_3"  type="car" route="r_ew" depart="18"/>
+    <vehicle id="we_3"  type="car" route="r_we" depart="21"/>
+    <vehicle id="ew_4"  type="car" route="r_ew" depart="24"/>
+    <vehicle id="we_4"  type="car" route="r_we" depart="27"/>
+    <vehicle id="ew_5"  type="car" route="r_ew" depart="30"/>
+    <vehicle id="we_5"  type="car" route="r_we" depart="33"/>
+    <vehicle id="ew_6"  type="car" route="r_ew" depart="36"/>
+    <vehicle id="we_6"  type="car" route="r_we" depart="39"/>
+    <vehicle id="ew_7"  type="car" route="r_ew" depart="42"/>
+    <vehicle id="we_7"  type="car" route="r_we" depart="45"/>
+    <vehicle id="ew_8"  type="car" route="r_ew" depart="48"/>
+    <vehicle id="we_8"  type="car" route="r_we" depart="51"/>
+    <vehicle id="ew_9"  type="car" route="r_ew" depart="54"/>
+    <vehicle id="we_9"  type="car" route="r_we" depart="57"/>
+</routes>
